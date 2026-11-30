@@ -1,0 +1,429 @@
+{
+  "sklearn": "1.9.1",
+  "eda": {
+    "n_mentah": 3551,
+    "n": 3497,
+    "dibuang": 54,
+    "awal": "2012-08-29T08:00:03Z",
+    "akhir": "2026-10-30T12:00:11Z",
+    "diambil": "2026-11-30T04:46:18+00:00",
+    "kosong": {
+      "likes": 2,
+      "komentar": 10
+    },
+    "ramai": 1751,
+    "tidak": 1746,
+    "n_train": 2797,
+    "n_test": 700,
+    "train_ramai": 1400,
+    "test_ramai": 351,
+    "views_min": 6569,
+    "views_median": 477714.0,
+    "views_max": 43121043,
+    "durasi_median": 764.0,
+    "durasi": [
+      {
+        "durasi_grup": "<=1 mnt",
+        "size": 301,
+        "mean": 0.34219269102990035
+      },
+      {
+        "durasi_grup": "1-3 mnt",
+        "size": 507,
+        "mean": 0.21104536489151873
+      },
+      {
+        "durasi_grup": "3-10 mnt",
+        "size": 362,
+        "mean": 0.43922651933701656
+      },
+      {
+        "durasi_grup": "10-20 mnt",
+        "size": 671,
+        "mean": 0.5171385991058122
+      },
+      {
+        "durasi_grup": "20-40 mnt",
+        "size": 398,
+        "mean": 0.5653266331658291
+      },
+      {
+        "durasi_grup": ">40 mnt",
+        "size": 558,
+        "mean": 0.8225806451612904
+      }
+    ],
+    "hari": [
+      {
+        "hari": 0,
+        "size": 449,
+        "mean": 0.5055679287305123
+      },
+      {
+        "hari": 1,
+        "size": 393,
+        "mean": 0.5241730279898219
+      },
+      {
+        "hari": 2,
+        "size": 437,
+        "mean": 0.5720823798627003
+      },
+      {
+        "hari": 3,
+        "size": 459,
+        "mean": 0.49673202614379086
+      },
+      {
+        "hari": 4,
+        "size": 459,
+        "mean": 0.4749455337690632
+      },
+      {
+        "hari": 5,
+        "size": 349,
+        "mean": 0.4670487106017192
+      },
+      {
+        "hari": 6,
+        "size": 251,
+        "mean": 0.4302788844621514
+      }
+    ],
+    "tahun": [
+      {
+        "tahun": "2012",
+        "size": 7,
+        "median": 3560649.0
+      },
+      {
+        "tahun": "2013",
+        "size": 51,
+        "median": 2500175.0
+      },
+      {
+        "tahun": "2014",
+        "size": 16,
+        "median": 230252.0
+      },
+      {
+        "tahun": "2015",
+        "size": 34,
+        "median": 575897.5
+      },
+      {
+        "tahun": "2016",
+        "size": 287,
+        "median": 352487.0
+      },
+      {
+        "tahun": "2017",
+        "size": 201,
+        "median": 493486.0
+      },
+      {
+        "tahun": "2018",
+        "size": 110,
+        "median": 1367267.0
+      },
+      {
+        "tahun": "2019",
+        "size": 256,
+        "median": 1145804.0
+      },
+      {
+        "tahun": "2020",
+        "size": 247,
+        "median": 620181.0
+      },
+      {
+        "tahun": "2021",
+        "size": 242,
+        "median": 644858.0
+      },
+      {
+        "tahun": "2022",
+        "size": 263,
+        "median": 395073.0
+      },
+      {
+        "tahun": "2023",
+        "size": 260,
+        "median": 516804.0
+      },
+      {
+        "tahun": "2024",
+        "size": 244,
+        "median": 603774.0
+      },
+      {
+        "tahun": "2025",
+        "size": 723,
+        "median": 166950.0
+      },
+      {
+        "tahun": "2026",
+        "size": 556,
+        "median": 241449.5
+      }
+    ],
+    "uji_waktu_mulai": "2025-10-23T12:01:36Z",
+    "uji_waktu_n": 700,
+    "uji_waktu_ramai": 351
+  },
+  "baseline": {
+    "accuracy": 0.5014285714285714,
+    "precision": 0.5014285714285714,
+    "recall": 1.0,
+    "f1": 0.6679352997145576,
+    "f1_macro": 0.3339676498572788,
+    "roc_auc": 0.5,
+    "tn": 0,
+    "fp": 349,
+    "fn": 0,
+    "tp": 351
+  },
+  "aturan_durasi": {
+    "utama": {
+      "accuracy": 0.66,
+      "precision": 0.6146044624746451,
+      "recall": 0.8632478632478633,
+      "f1": 0.7180094786729858,
+      "f1_macro": 0.6449759623580756
+    },
+    "waktu": {
+      "accuracy": 0.8428571428571429,
+      "precision": 0.8707692307692307,
+      "recall": 0.8062678062678063,
+      "f1": 0.8372781065088757,
+      "f1_macro": 0.8426722024257085
+    }
+  },
+  "hasil": [
+    {
+      "model": "Decision Tree",
+      "kombinasi": 80,
+      "detik": 21.1,
+      "cv_std": 0.013876251697347504,
+      "train_f1_macro": 0.7730783179395615,
+      "cv_f1_macro": 0.6692278429272801,
+      "cv_accuracy": 0.6714311270125224,
+      "cv_precision": 0.6873948343376318,
+      "cv_recall": 0.6421428571428571,
+      "cv_f1": 0.6598409665314697,
+      "cv_roc_auc": 0.7112552986248264,
+      "test_accuracy": 0.7042857142857143,
+      "test_precision": 0.711764705882353,
+      "test_recall": 0.6894586894586895,
+      "test_f1": 0.7004341534008683,
+      "test_f1_macro": 0.7042368228217317,
+      "test_roc_auc": 0.7515367472387531,
+      "test_tn": 251,
+      "test_fp": 98,
+      "test_fn": 109,
+      "test_tp": 242,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 10,
+        "min_samples_leaf": 1,
+        "ngram_range": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "model": "Random Forest",
+      "kombinasi": 24,
+      "detik": 69.7,
+      "cv_std": 0.01640320839720562,
+      "train_f1_macro": 0.8439000870108035,
+      "cv_f1_macro": 0.696580371881123,
+      "cv_accuracy": 0.6968087145412726,
+      "cv_precision": 0.7051284936382617,
+      "cv_recall": 0.6785714285714286,
+      "cv_f1": 0.691282419377796,
+      "cv_roc_auc": 0.7696914362519202,
+      "test_accuracy": 0.7085714285714285,
+      "test_precision": 0.7070422535211267,
+      "test_recall": 0.7150997150997151,
+      "test_f1": 0.7110481586402266,
+      "test_f1_macro": 0.7085500159195369,
+      "test_roc_auc": 0.7811737238671337,
+      "test_tn": 245,
+      "test_fp": 104,
+      "test_fn": 100,
+      "test_tp": 251,
+      "params": {
+        "max_depth": 20,
+        "max_features": 0.1,
+        "min_samples_leaf": 3,
+        "ngram_range": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "model": "SVM",
+      "kombinasi": 32,
+      "detik": 77.6,
+      "cv_std": 0.014650044536250545,
+      "train_f1_macro": 0.7625941799676574,
+      "cv_f1_macro": 0.6823937018398414,
+      "cv_accuracy": 0.6825134168157424,
+      "cv_precision": 0.6822879597047227,
+      "cv_recall": 0.6849999999999999,
+      "cv_f1": 0.6833965765237362,
+      "cv_roc_auc": 0.7454673853412332,
+      "test_accuracy": 0.6928571428571428,
+      "test_precision": 0.692090395480226,
+      "test_recall": 0.698005698005698,
+      "test_f1": 0.6950354609929078,
+      "test_f1_macro": 0.6928414715036482,
+      "test_roc_auc": 0.7636633768438925,
+      "test_tn": 240,
+      "test_fp": 109,
+      "test_fn": 106,
+      "test_tp": 245,
+      "params": {
+        "C": 10,
+        "gamma": 0.01,
+        "kernel": "rbf",
+        "ngram_range": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "hasil_waktu": [
+    {
+      "model": "Decision Tree",
+      "kombinasi": 80,
+      "detik": 15.6,
+      "cv_std": 0.08441150343811032,
+      "train_f1_macro": 0.6456844195997906,
+      "cv_f1_macro": 0.6258296620767478,
+      "cv_accuracy": 0.6296137339055793,
+      "cv_precision": 0.6339565220437596,
+      "cv_recall": 0.6569021480541468,
+      "cv_f1": 0.6388794664876588,
+      "cv_roc_auc": 0.6418917870071053,
+      "test_accuracy": 0.8071428571428572,
+      "test_precision": 0.8624161073825504,
+      "test_recall": 0.7321937321937322,
+      "test_f1": 0.7919876733436055,
+      "test_f1_macro": 0.806113676884852,
+      "test_roc_auc": 0.8479742691777075,
+      "test_tn": 308,
+      "test_fp": 41,
+      "test_fn": 94,
+      "test_tp": 257,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "ngram_range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "model": "Random Forest",
+      "kombinasi": 24,
+      "detik": 46.1,
+      "cv_std": 0.09850062532985808,
+      "train_f1_macro": 0.8134572949503953,
+      "cv_f1_macro": 0.6151535337474959,
+      "cv_accuracy": 0.6197424892703862,
+      "cv_precision": 0.6411723551207064,
+      "cv_recall": 0.577221910290211,
+      "cv_f1": 0.6010846052743583,
+      "cv_roc_auc": 0.6487938466701134,
+      "test_accuracy": 0.8328571428571429,
+      "test_precision": 0.8726114649681529,
+      "test_recall": 0.7806267806267806,
+      "test_f1": 0.8240601503759398,
+      "test_f1_macro": 0.832438238453276,
+      "test_roc_auc": 0.8570600576331235,
+      "test_tn": 309,
+      "test_fp": 40,
+      "test_fn": 77,
+      "test_tp": 274,
+      "params": {
+        "max_depth": 20,
+        "max_features": 0.1,
+        "min_samples_leaf": 5,
+        "ngram_range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "model": "SVM",
+      "kombinasi": 32,
+      "detik": 43.9,
+      "cv_std": 0.10284340698142534,
+      "train_f1_macro": 0.5751366381830352,
+      "cv_f1_macro": 0.6025202912121772,
+      "cv_accuracy": 0.6175965665236052,
+      "cv_precision": 0.6216473769263478,
+      "cv_recall": 0.7195399589085589,
+      "cv_f1": 0.6548338422762543,
+      "cv_roc_auc": 0.628963190130954,
+      "test_accuracy": 0.8414285714285714,
+      "test_precision": 0.8726708074534162,
+      "test_recall": 0.8005698005698005,
+      "test_f1": 0.8350668647845468,
+      "test_f1_macro": 0.8411923044693024,
+      "test_roc_auc": 0.8453864929509629,
+      "test_tn": 308,
+      "test_fp": 41,
+      "test_fn": 70,
+      "test_tp": 281,
+      "params": {
+        "C": 0.3,
+        "gamma": 0.01,
+        "kernel": "rbf",
+        "ngram_range": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "pemenang": "Random Forest",
+  "model_final": {
+    "accuracy": 0.7085714285714285,
+    "precision": 0.7070422535211267,
+    "recall": 0.7150997150997151,
+    "f1": 0.7110481586402266,
+    "f1_macro": 0.7085500159195369,
+    "roc_auc": 0.7811737238671337,
+    "tn": 245,
+    "fp": 104,
+    "fn": 100,
+    "tp": 251
+  },
+  "importance": {
+    "log_durasi": 0.0682,
+    "judul": 0.0576,
+    "log_deskripsi": 0.0158,
+    "video_pendek": 0.0087,
+    "jumlah_tag": 0.0071,
+    "jam_wib": 0.0063,
+    "hari": 0.0039,
+    "rasio_kapital": 0.0035,
+    "kategori_id": 0.0032,
+    "jumlah_kata": 0.0029,
+    "ada_ft": 0.002,
+    "jumlah_angka": 0.0011,
+    "ada_tanya": 0.0011,
+    "panjang_judul": 0.0008,
+    "ada_emoji": -0.0002,
+    "ada_seru": -0.0019
+  }
+}
